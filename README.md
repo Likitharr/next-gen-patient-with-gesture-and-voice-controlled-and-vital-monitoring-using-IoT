@@ -1,0 +1,1 @@
+# next-gen-patient-with-gesture-and-voice-controlled-and-vital-monitoring-using-IoT
